@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Test data and output
+gnucash_test/
+GNUtest/
+testData.gnucash
+*.gnucash
+
+# Build artifacts
+dist/
+build/
+*.spec
+
+# Claude Code internal files
+.claude/
